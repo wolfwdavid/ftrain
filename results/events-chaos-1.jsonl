@@ -1,0 +1,66 @@
+{"t": 1797457665.721576, "event": "launch", "attempt": 0, "pids": [3822, 3823, 3824, 3825]}
+{"t": 1797457671.4905946, "event": "resumed", "step": 0, "skipped": []}
+{"t": 1797457671.5534606, "event": "first_step", "step": 1}
+{"t": 1797457672.39377, "event": "checkpoint", "step": 25, "ms": 33.7, "loss": 0.9889}
+{"t": 1797457673.159512, "event": "checkpoint", "step": 50, "ms": 38.2, "loss": 0.3951}
+{"t": 1797457674.051152, "event": "checkpoint", "step": 75, "ms": 38.9, "loss": 0.2957}
+{"t": 1797457674.4654438, "event": "fault", "kind": "sigkill", "at_step": 88, "rank": 3}
+{"t": 1797457674.5713978, "event": "attempt_end", "attempt": 0, "reason": "crash", "last_step": 88, "exit_codes": [null, null, null, -9]}
+{"t": 1797457675.0747826, "event": "launch", "attempt": 1, "pids": [3851, 3852, 3853, 3854]}
+{"t": 1797457680.8925889, "event": "resumed", "step": 75, "skipped": []}
+{"t": 1797457680.9480042, "event": "first_step", "step": 76}
+{"t": 1797457681.7286422, "event": "checkpoint", "step": 100, "ms": 26.0, "loss": 0.1842}
+{"t": 1797457682.5017164, "event": "checkpoint", "step": 125, "ms": 34.2, "loss": 0.2245}
+{"t": 1797457683.2683527, "event": "checkpoint", "step": 150, "ms": 48.9, "loss": 0.1499}
+{"t": 1797457683.8469603, "event": "fault", "kind": "preempt", "at_step": 170, "rank": null}
+{"t": 1797457683.9108407, "event": "checkpoint", "step": 171, "ms": 40.9, "loss": 0.1423}
+{"t": 1797457683.9109397, "event": "preempt_checkpoint", "step": 171}
+{"t": 1797457683.9658263, "event": "attempt_end", "attempt": 1, "reason": "preempted", "last_step": 171, "exit_codes": [75, 75, 75, 75], "clean": true}
+{"t": 1797457683.9760516, "event": "requeue"}
+{"t": 1797457684.226667, "event": "launch", "attempt": 0, "pids": [3881, 3882, 3883, 3884]}
+{"t": 1797457690.8866768, "event": "resumed", "step": 171, "skipped": []}
+{"t": 1797457690.9949088, "event": "first_step", "step": 172}
+{"t": 1797457691.1586916, "event": "checkpoint", "step": 175, "ms": 34.4, "loss": 0.1154}
+{"t": 1797457691.9698975, "event": "checkpoint", "step": 200, "ms": 36.2, "loss": 0.1686}
+{"t": 1797457692.6958375, "event": "checkpoint", "step": 225, "ms": 31.9, "loss": 0.0848}
+{"t": 1797457693.4934807, "event": "checkpoint", "step": 250, "ms": 24.1, "loss": 0.1236}
+{"t": 1797457694.007375, "event": "fault", "kind": "sigkill", "at_step": 261, "rank": 3}
+{"t": 1797457694.1511621, "event": "attempt_end", "attempt": 0, "reason": "crash", "last_step": 261, "exit_codes": [null, null, null, -9]}
+{"t": 1797457694.6554177, "event": "launch", "attempt": 1, "pids": [3910, 3911, 3912, 3913]}
+{"t": 1797457701.8320599, "event": "resumed", "step": 250, "skipped": []}
+{"t": 1797457701.930202, "event": "first_step", "step": 251}
+{"t": 1797457702.9118116, "event": "checkpoint", "step": 275, "ms": 24.6, "loss": 0.102}
+{"t": 1797457703.9950476, "event": "checkpoint", "step": 300, "ms": 28.1, "loss": 0.067}
+{"t": 1797457705.119826, "event": "fault", "kind": "corrupt", "at_step": 324, "rank": 3}
+{"t": 1797457705.2293048, "event": "attempt_end", "attempt": 1, "reason": "crash", "last_step": 324, "exit_codes": [null, null, null, -9]}
+{"t": 1797457706.2323241, "event": "launch", "attempt": 2, "pids": [3939, 3940, 3941, 3942]}
+{"t": 1797457712.8447292, "event": "resumed", "step": 275, "skipped": [{"file": "ckpt-00000300.json", "error": "ValueError: size 1820839 != manifest 3641679"}]}
+{"t": 1797457712.9139397, "event": "first_step", "step": 276}
+{"t": 1797457713.8144097, "event": "checkpoint", "step": 300, "ms": 41.6, "loss": 0.067}
+{"t": 1797457714.9383492, "event": "checkpoint", "step": 325, "ms": 36.6, "loss": 0.1064}
+{"t": 1797457715.8005764, "event": "checkpoint", "step": 350, "ms": 28.9, "loss": 0.0912}
+{"t": 1797457716.6800654, "event": "checkpoint", "step": 375, "ms": 30.7, "loss": 0.0492}
+{"t": 1797457717.276432, "event": "fault", "kind": "preempt", "at_step": 393, "rank": null}
+{"t": 1797457717.349889, "event": "checkpoint", "step": 394, "ms": 38.1, "loss": 0.0403}
+{"t": 1797457717.35001, "event": "preempt_checkpoint", "step": 394}
+{"t": 1797457717.3920043, "event": "attempt_end", "attempt": 2, "reason": "preempted", "last_step": 394, "exit_codes": [75, 75, 75, 75], "clean": true}
+{"t": 1797457717.4246898, "event": "requeue"}
+{"t": 1797457718.0125499, "event": "launch", "attempt": 0, "pids": [3969, 3970, 3971, 3972]}
+{"t": 1797457723.3925211, "event": "resumed", "step": 394, "skipped": []}
+{"t": 1797457723.4528205, "event": "first_step", "step": 395}
+{"t": 1797457723.6904259, "event": "checkpoint", "step": 400, "ms": 24.7, "loss": 0.0419}
+{"t": 1797457724.5061364, "event": "checkpoint", "step": 425, "ms": 29.5, "loss": 0.0499}
+{"t": 1797457725.6714833, "event": "checkpoint", "step": 450, "ms": 30.0, "loss": 0.0476}
+{"t": 1797457726.233414, "event": "fault", "kind": "hang", "at_step": 466, "rank": 3}
+{"t": 1797457731.2507029, "event": "attempt_end", "attempt": 0, "reason": "hang", "last_step": 466, "exit_codes": [null, null, null, null], "stale_ranks": [0, 1, 2, 3]}
+{"t": 1797457731.7536263, "event": "launch", "attempt": 1, "pids": [3998, 3999, 4000, 4001]}
+{"t": 1797457737.9911869, "event": "resumed", "step": 450, "skipped": []}
+{"t": 1797457738.0858495, "event": "first_step", "step": 451}
+{"t": 1797457738.818556, "event": "checkpoint", "step": 475, "ms": 23.5, "loss": 0.0259}
+{"t": 1797457739.5316882, "event": "checkpoint", "step": 500, "ms": 30.9, "loss": 0.1138}
+{"t": 1797457740.3314154, "event": "checkpoint", "step": 525, "ms": 30.9, "loss": 0.0417}
+{"t": 1797457741.132768, "event": "checkpoint", "step": 550, "ms": 24.3, "loss": 0.0229}
+{"t": 1797457741.8994138, "event": "checkpoint", "step": 575, "ms": 34.2, "loss": 0.0539}
+{"t": 1797457742.7036364, "event": "checkpoint", "step": 600, "ms": 53.5, "loss": 0.0201}
+{"t": 1797457742.7263393, "event": "finished", "step": 600, "sha256": "028c52eaa16a1885e37634cab0d7747921b2942a36c4ed693d2c7a5183527fe8"}
+{"t": 1797457742.7769551, "event": "attempt_end", "attempt": 1, "reason": "done", "last_step": 600, "exit_codes": [0, 0, 0, 0]}

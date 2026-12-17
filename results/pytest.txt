@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.12, pytest-9.2.0, pluggy-1.7.0 -- /opt/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /work
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 15 items
+
+tests/test_checkpoint.py::test_roundtrip_and_keep_last_n PASSED          [  6%]
+tests/test_checkpoint.py::test_crash_mid_write_never_exposes_a_partial_checkpoint[1] PASSED [ 13%]
+tests/test_checkpoint.py::test_crash_mid_write_never_exposes_a_partial_checkpoint[2] PASSED [ 20%]
+tests/test_checkpoint.py::test_corrupt_newest_checkpoint_falls_back_to_previous[truncate-ckpt-00000003.pt] PASSED [ 26%]
+tests/test_checkpoint.py::test_corrupt_newest_checkpoint_falls_back_to_previous[flip_one_bit-ckpt-00000003.pt] PASSED [ 33%]
+tests/test_checkpoint.py::test_corrupt_newest_checkpoint_falls_back_to_previous[<lambda>-ckpt-00000003.pt] PASSED [ 40%]
+tests/test_checkpoint.py::test_corrupt_newest_checkpoint_falls_back_to_previous[truncate-ckpt-00000003.json] PASSED [ 46%]
+tests/test_checkpoint.py::test_all_corrupt_or_empty_means_start_from_scratch PASSED [ 53%]
+tests/test_resume.py::test_resume_after_crash_is_bit_identical_to_uninterrupted_run PASSED [ 60%]
+tests/test_supervisor.py::test_clean_run_is_not_restarted PASSED         [ 66%]
+tests/test_supervisor.py::test_crashed_rank_triggers_one_relaunch PASSED [ 73%]
+tests/test_supervisor.py::test_hung_rank_is_detected_by_heartbeat_timeout_and_survivors_torn_down PASSED [ 80%]
+tests/test_supervisor.py::test_retries_are_bounded_and_back_off PASSED   [ 86%]
+tests/test_supervisor.py::test_preemption_is_forwarded_and_reported_with_distinct_exit_code PASSED [ 93%]
+tests/test_supervisor.py::test_rank_that_ignores_sigterm_is_killed_when_grace_expires PASSED [100%]
+
+============================= 15 passed in 59.82s ==============================

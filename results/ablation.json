@@ -1,0 +1,59 @@
+{
+  "config": {
+    "world": 3,
+    "crash_at_step": 70,
+    "train_args": [
+      "--steps",
+      "120",
+      "--ckpt-every",
+      "20",
+      "--hidden",
+      "128"
+    ]
+  },
+  "rows": [
+    {
+      "omitted_on_resume": null,
+      "bit_identical": true
+    },
+    {
+      "omitted_on_resume": "optimizer",
+      "bit_identical": false,
+      "max_abs_diff": 0.019828692078590393,
+      "elements_differing": 26122,
+      "elements_total": 26122
+    },
+    {
+      "omitted_on_resume": "scheduler",
+      "bit_identical": false,
+      "max_abs_diff": 0.019589833915233612,
+      "elements_differing": 26122,
+      "elements_total": 26122
+    },
+    {
+      "omitted_on_resume": "scaler",
+      "bit_identical": true
+    },
+    {
+      "omitted_on_resume": "rng",
+      "bit_identical": false,
+      "max_abs_diff": 0.004628196358680725,
+      "elements_differing": 26122,
+      "elements_total": 26122
+    },
+    {
+      "omitted_on_resume": "data_position",
+      "bit_identical": false,
+      "max_abs_diff": 0.0052560195326805115,
+      "elements_differing": 26122,
+      "elements_total": 26122
+    },
+    {
+      "omitted_on_resume": "ddp_warmup",
+      "bit_identical": false,
+      "max_abs_diff": 1.4901161193847656e-08,
+      "elements_differing": 111,
+      "elements_total": 26122
+    }
+  ]
+}

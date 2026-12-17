@@ -1,0 +1,22 @@
+[project]
+name = "ftrain"
+version = "0.1.0"
+description = "Fault-tolerant DistributedDataParallel training harness with measured recovery"
+requires-python = ">=3.12,<3.13"
+dependencies = ["torch>=2.6", "numpy>=2"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+# CPU-only wheels: a few hundred MB instead of the multi-GB CUDA build.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

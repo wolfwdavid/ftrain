@@ -1,0 +1,29 @@
+{"t": 1797457469.054747, "event": "launch", "attempt": 0, "pids": [3586, 3587, 3588, 3589]}
+{"t": 1797457472.7101052, "event": "resumed", "step": 0, "skipped": []}
+{"t": 1797457472.7469685, "event": "first_step", "step": 1}
+{"t": 1797457473.2664382, "event": "checkpoint", "step": 25, "ms": 20.5, "loss": 0.9889}
+{"t": 1797457473.8600528, "event": "checkpoint", "step": 50, "ms": 29.6, "loss": 0.3951}
+{"t": 1797457474.8638077, "event": "checkpoint", "step": 75, "ms": 22.2, "loss": 0.2957}
+{"t": 1797457475.7236934, "event": "checkpoint", "step": 100, "ms": 78.8, "loss": 0.1842}
+{"t": 1797457476.647246, "event": "checkpoint", "step": 125, "ms": 27.9, "loss": 0.2245}
+{"t": 1797457477.522326, "event": "checkpoint", "step": 150, "ms": 25.5, "loss": 0.1499}
+{"t": 1797457478.1953757, "event": "checkpoint", "step": 175, "ms": 19.1, "loss": 0.1154}
+{"t": 1797457478.7174873, "event": "checkpoint", "step": 200, "ms": 16.0, "loss": 0.1686}
+{"t": 1797457479.1794517, "event": "checkpoint", "step": 225, "ms": 16.6, "loss": 0.0848}
+{"t": 1797457479.6242568, "event": "checkpoint", "step": 250, "ms": 13.5, "loss": 0.1236}
+{"t": 1797457480.0487394, "event": "checkpoint", "step": 275, "ms": 16.4, "loss": 0.102}
+{"t": 1797457480.5030615, "event": "checkpoint", "step": 300, "ms": 19.6, "loss": 0.067}
+{"t": 1797457480.9649017, "event": "checkpoint", "step": 325, "ms": 18.0, "loss": 0.1064}
+{"t": 1797457481.4402356, "event": "checkpoint", "step": 350, "ms": 16.3, "loss": 0.0912}
+{"t": 1797457481.9242356, "event": "checkpoint", "step": 375, "ms": 17.5, "loss": 0.0492}
+{"t": 1797457482.4230638, "event": "checkpoint", "step": 400, "ms": 16.5, "loss": 0.0419}
+{"t": 1797457482.969522, "event": "checkpoint", "step": 425, "ms": 18.8, "loss": 0.0499}
+{"t": 1797457483.6174846, "event": "checkpoint", "step": 450, "ms": 17.7, "loss": 0.0476}
+{"t": 1797457484.3018892, "event": "checkpoint", "step": 475, "ms": 31.0, "loss": 0.0259}
+{"t": 1797457484.907227, "event": "checkpoint", "step": 500, "ms": 34.8, "loss": 0.1138}
+{"t": 1797457485.9640906, "event": "checkpoint", "step": 525, "ms": 31.6, "loss": 0.0417}
+{"t": 1797457488.7498505, "event": "checkpoint", "step": 550, "ms": 91.2, "loss": 0.0229}
+{"t": 1797457491.0508876, "event": "checkpoint", "step": 575, "ms": 76.1, "loss": 0.0539}
+{"t": 1797457493.67221, "event": "checkpoint", "step": 600, "ms": 179.0, "loss": 0.0201}
+{"t": 1797457493.7337236, "event": "finished", "step": 600, "sha256": "028c52eaa16a1885e37634cab0d7747921b2942a36c4ed693d2c7a5183527fe8"}
+{"t": 1797457493.8041096, "event": "attempt_end", "attempt": 0, "reason": "done", "last_step": 600, "exit_codes": [0, 0, 0, 0]}

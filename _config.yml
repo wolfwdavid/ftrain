@@ -1,0 +1,2 @@
+title: ftrain
+description: Fault-tolerant PyTorch distributed training harness with chaos measurements

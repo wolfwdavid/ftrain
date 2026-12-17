@@ -1,0 +1,379 @@
+{
+  "env": {
+    "where": "linux container",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+    "python": "3.12.12",
+    "torch": "2.16.0+cpu",
+    "cpus": 4,
+    "loadavg_1m_start": 2.27,
+    "loadavg_1m_end": 3.34
+  },
+  "config": {
+    "work": "/tmp/tml-ft-runs",
+    "out": "results",
+    "trials": 3,
+    "world": 4,
+    "steps": 600,
+    "ckpt_every": 25,
+    "hb_timeout": 5.0,
+    "seed": 0,
+    "backend": "gloo",
+    "accum": 2,
+    "keep": 3
+  },
+  "baseline": {
+    "exit_code": 0,
+    "wall_s": 24.87,
+    "sha256": "028c52eaa16a1885e37634cab0d7747921b2942a36c4ed693d2c7a5183527fe8",
+    "unplanned_restarts": 0,
+    "faults_not_injected": 0,
+    "checkpoints_written": 24,
+    "checkpoint_write_ms": {
+      "min": 13.5,
+      "mean": 35.592,
+      "max": 179.0
+    }
+  },
+  "summary": {
+    "faults_injected": 18,
+    "unplanned_restarts": 0,
+    "recoveries": 18,
+    "trials_completed": 3,
+    "trials_bit_identical": 3,
+    "steps_lost": {
+      "min": 0,
+      "mean": 13.611,
+      "max": 49
+    },
+    "recover_s": {
+      "min": 6.176,
+      "mean": 10.503,
+      "max": 19.702
+    },
+    "by_kind": {
+      "corrupt": {
+        "n": 3,
+        "steps_lost": {
+          "min": 28,
+          "mean": 40.667,
+          "max": 49
+        },
+        "detect_s": {
+          "min": 0.076,
+          "mean": 0.164,
+          "max": 0.306
+        },
+        "recover_s": {
+          "min": 6.792,
+          "mean": 11.111,
+          "max": 18.746
+        }
+      },
+      "hang": {
+        "n": 3,
+        "steps_lost": {
+          "min": 16,
+          "mean": 18.667,
+          "max": 22
+        },
+        "detect_s": {
+          "min": 5.017,
+          "mean": 5.068,
+          "max": 5.135
+        },
+        "recover_s": {
+          "min": 11.79,
+          "mean": 12.836,
+          "max": 14.866
+        }
+      },
+      "preempt": {
+        "n": 6,
+        "steps_lost": {
+          "min": 0,
+          "mean": 0,
+          "max": 0
+        },
+        "detect_s": {
+          "min": 0.116,
+          "mean": 0.172,
+          "max": 0.322
+        },
+        "recover_s": {
+          "min": 6.176,
+          "mean": 8.739,
+          "max": 17.664
+        }
+      },
+      "sigkill": {
+        "n": 6,
+        "steps_lost": {
+          "min": 1,
+          "mean": 11.167,
+          "max": 17
+        },
+        "detect_s": {
+          "min": 0.08,
+          "mean": 0.159,
+          "max": 0.273
+        },
+        "recover_s": {
+          "min": 6.483,
+          "mean": 10.796,
+          "max": 19.702
+        }
+      }
+    }
+  },
+  "trials": [
+    {
+      "exit_code": 0,
+      "wall_s": 171.43,
+      "sha256": "028c52eaa16a1885e37634cab0d7747921b2942a36c4ed693d2c7a5183527fe8",
+      "unplanned_restarts": 0,
+      "faults_not_injected": 0,
+      "chaos_seed": 0,
+      "bit_identical": true,
+      "faults": [
+        {
+          "kind": "preempt",
+          "rank": null,
+          "injected_at_step": 79,
+          "detected_as": "preempted",
+          "detect_s": 0.322,
+          "last_step_before_failure": 79,
+          "resumed_from_step": 79,
+          "steps_lost": 0,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 17.664
+        },
+        {
+          "kind": "corrupt",
+          "rank": 2,
+          "injected_at_step": 170,
+          "detected_as": "crash",
+          "detect_s": 0.306,
+          "last_step_before_failure": 170,
+          "resumed_from_step": 125,
+          "steps_lost": 45,
+          "corrupt_checkpoints_skipped": 1,
+          "recover_s": 18.746
+        },
+        {
+          "kind": "sigkill",
+          "rank": 1,
+          "injected_at_step": 242,
+          "detected_as": "crash",
+          "detect_s": 0.253,
+          "last_step_before_failure": 242,
+          "resumed_from_step": 225,
+          "steps_lost": 17,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 19.702
+        },
+        {
+          "kind": "sigkill",
+          "rank": 0,
+          "injected_at_step": 337,
+          "detected_as": "crash",
+          "detect_s": 0.273,
+          "last_step_before_failure": 337,
+          "resumed_from_step": 325,
+          "steps_lost": 12,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 17.378
+        },
+        {
+          "kind": "hang",
+          "rank": 2,
+          "injected_at_step": 393,
+          "detected_as": "hang",
+          "detect_s": 5.135,
+          "last_step_before_failure": 393,
+          "resumed_from_step": 375,
+          "steps_lost": 18,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 14.866
+        },
+        {
+          "kind": "preempt",
+          "rank": null,
+          "injected_at_step": 492,
+          "detected_as": "preempted",
+          "detect_s": 0.156,
+          "last_step_before_failure": 493,
+          "resumed_from_step": 493,
+          "steps_lost": 0,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 6.615
+        }
+      ]
+    },
+    {
+      "exit_code": 0,
+      "wall_s": 77.43,
+      "sha256": "028c52eaa16a1885e37634cab0d7747921b2942a36c4ed693d2c7a5183527fe8",
+      "unplanned_restarts": 0,
+      "faults_not_injected": 0,
+      "chaos_seed": 1,
+      "bit_identical": true,
+      "faults": [
+        {
+          "kind": "sigkill",
+          "rank": 3,
+          "injected_at_step": 88,
+          "detected_as": "crash",
+          "detect_s": 0.106,
+          "last_step_before_failure": 88,
+          "resumed_from_step": 75,
+          "steps_lost": 13,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 6.483
+        },
+        {
+          "kind": "preempt",
+          "rank": null,
+          "injected_at_step": 170,
+          "detected_as": "preempted",
+          "detect_s": 0.119,
+          "last_step_before_failure": 171,
+          "resumed_from_step": 171,
+          "steps_lost": 0,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 7.148
+        },
+        {
+          "kind": "sigkill",
+          "rank": 3,
+          "injected_at_step": 261,
+          "detected_as": "crash",
+          "detect_s": 0.144,
+          "last_step_before_failure": 261,
+          "resumed_from_step": 250,
+          "steps_lost": 11,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 7.923
+        },
+        {
+          "kind": "corrupt",
+          "rank": 3,
+          "injected_at_step": 324,
+          "detected_as": "crash",
+          "detect_s": 0.109,
+          "last_step_before_failure": 324,
+          "resumed_from_step": 275,
+          "steps_lost": 49,
+          "corrupt_checkpoints_skipped": 1,
+          "recover_s": 7.794
+        },
+        {
+          "kind": "preempt",
+          "rank": null,
+          "injected_at_step": 393,
+          "detected_as": "preempted",
+          "detect_s": 0.116,
+          "last_step_before_failure": 394,
+          "resumed_from_step": 394,
+          "steps_lost": 0,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 6.176
+        },
+        {
+          "kind": "hang",
+          "rank": 3,
+          "injected_at_step": 466,
+          "detected_as": "hang",
+          "detect_s": 5.017,
+          "last_step_before_failure": 466,
+          "resumed_from_step": 450,
+          "steps_lost": 16,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 11.852
+        }
+      ]
+    },
+    {
+      "exit_code": 0,
+      "wall_s": 74.22,
+      "sha256": "028c52eaa16a1885e37634cab0d7747921b2942a36c4ed693d2c7a5183527fe8",
+      "unplanned_restarts": 0,
+      "faults_not_injected": 0,
+      "chaos_seed": 2,
+      "bit_identical": true,
+      "faults": [
+        {
+          "kind": "sigkill",
+          "rank": 1,
+          "injected_at_step": 76,
+          "detected_as": "crash",
+          "detect_s": 0.08,
+          "last_step_before_failure": 76,
+          "resumed_from_step": 75,
+          "steps_lost": 1,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 6.618
+        },
+        {
+          "kind": "corrupt",
+          "rank": 3,
+          "injected_at_step": 178,
+          "detected_as": "crash",
+          "detect_s": 0.076,
+          "last_step_before_failure": 178,
+          "resumed_from_step": 150,
+          "steps_lost": 28,
+          "corrupt_checkpoints_skipped": 1,
+          "recover_s": 6.792
+        },
+        {
+          "kind": "preempt",
+          "rank": null,
+          "injected_at_step": 233,
+          "detected_as": "preempted",
+          "detect_s": 0.185,
+          "last_step_before_failure": 235,
+          "resumed_from_step": 235,
+          "steps_lost": 0,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 7.034
+        },
+        {
+          "kind": "sigkill",
+          "rank": 2,
+          "injected_at_step": 338,
+          "detected_as": "crash",
+          "detect_s": 0.096,
+          "last_step_before_failure": 338,
+          "resumed_from_step": 325,
+          "steps_lost": 13,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 6.674
+        },
+        {
+          "kind": "preempt",
+          "rank": null,
+          "injected_at_step": 382,
+          "detected_as": "preempted",
+          "detect_s": 0.135,
+          "last_step_before_failure": 384,
+          "resumed_from_step": 384,
+          "steps_lost": 0,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 7.798
+        },
+        {
+          "kind": "hang",
+          "rank": 2,
+          "injected_at_step": 497,
+          "detected_as": "hang",
+          "detect_s": 5.052,
+          "last_step_before_failure": 497,
+          "resumed_from_step": 475,
+          "steps_lost": 22,
+          "corrupt_checkpoints_skipped": 0,
+          "recover_s": 11.79
+        }
+      ]
+    }
+  ]
+}
